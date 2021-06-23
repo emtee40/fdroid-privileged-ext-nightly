@@ -1,0 +1,7 @@
+AuthorName: privileged-extension-nightly
+AuthorWebSite: https://gitlab.com/fdroid
+Categories: [nightly]
+Description: Nightly build of fdroid/privileged-extension
+IssueTracker: https://gitlab.com/fdroid/privileged-extension/issues
+SourceCode: https://gitlab.com/fdroid/privileged-extension
+Summary: Nightly build of fdroid/privileged-extension
